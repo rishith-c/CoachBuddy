@@ -1,0 +1,1 @@
+"""CoachBuddy computer vision package."""

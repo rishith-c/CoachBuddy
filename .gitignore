@@ -1,0 +1,39 @@
+# Credentials
+credentials.h
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcodeproj/xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+
+# Arduino
+*.elf
+*.hex
+*.bin
+
+# IDE
+.vscode/
+.idea/
+
+# Models
+*.tflite
+*.onnx
+!models/README.md
